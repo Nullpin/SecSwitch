@@ -1,0 +1,34 @@
+SecSwitch development time line
+
+
+Planned so far (30/11/2026): 
+- Hexadecimal recovery key generation 
+- Log activation events
+- Validate passphrases
+- Regen recovery keys
+- Destroy old Recovery keys
+
+-Decoy file opened trigger
+-Lockdown GUI 
+-Handle failed authentication
+-Send notifications 
+
+-Lockdown persistent and reliable
+-Introduce safeguards to prevent bypass
+-Windows shortcut, task switching, etc
+
+
+Hexadecimal recovery key generator -> Passphrase authentication -> Recovery key -> Decoy file trigger -> Lockdown GUI -> Notifications and login
+
+
+
+
+
+
+
+
+
+
+
+
+
