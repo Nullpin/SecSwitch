@@ -21,6 +21,10 @@ Planned so far (30/11/2026):
 Hexadecimal recovery key generator -> Passphrase authentication -> Recovery key -> Decoy file trigger -> Lockdown GUI -> Notifications and login
 
 
+Implemented so far as of 12/12/26:
+Hexademical recovery key generation
+Validation of recovery key
+Destroying used recovery keys
 
 
 
